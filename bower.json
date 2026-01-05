@@ -1,10 +1,10 @@
 {
-  "name": "angular-parse-ext",
-  "version": "1.8.3",
+  "name": "angular-parse-ext-lts",
+  "version": "1.8.4",
   "license": "MIT",
   "main": "./angular-parse-ext.js",
   "ignore": [],
   "dependencies": {
-    "angular": "1.8.3"
+    "angular": "1.8.4"
   }
 }
